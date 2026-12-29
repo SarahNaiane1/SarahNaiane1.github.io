@@ -111,6 +111,21 @@
     .slide{flex-basis:calc(50% - 6px)}
   }
   .nav[hidden]{display:none}
+
+  @media (min-width:900px){
+    main{max-width:none;width:100%;min-height:100vh;grid-template-columns:minmax(360px,28%) 1fr;gap:3vw;padding:32px 3vw;align-content:center;align-items:center}
+    .perfil{position:static}
+    .perfil h1{font-size:clamp(30px,2.6vw,46px)}
+    .perfil .role{font-size:clamp(16px,1.1vw,20px)}
+    .conteudo{min-width:0}
+    .slide{padding:clamp(22px,2.4vw,44px)}
+    .slide h2{font-size:clamp(20px,1.7vw,32px)}
+    .slide ul,.slide p,.slide .code{font-size:clamp(14px,1.1vw,19px)}
+    .menus{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(250px,30%),1fr));gap:12px;align-items:start;margin-top:20px}
+    .menus>*{margin:0}
+    .menus h3{display:none}
+    .menus footer{grid-column:1/-1;margin-top:12px}
+  }
 </style>
 </head>
 <body>
@@ -161,6 +176,7 @@
     </div>
   </section>
 
+  <div class="menus">
   <details>
     <summary><b>🔍</b><span>Sobre mim</span><em>›</em></summary>
     <div class="inner text">Sou Analista de Testes (QA), com mais de 4 anos de experiência em testes manuais e automatizados. Trabalho com Cypress, Robot Framework, APIs REST, testes não funcionais e CI/CD, em times ágeis, para melhorar a qualidade das entregas e prevenir falhas em produção.</div>
@@ -198,6 +214,7 @@
   <a class="row" href="https://github.com/SarahNaiane1?tab=repositories" target="_blank" rel="noopener"><b>📋</b><span>Meus repositórios</span><em>›</em></a>
 
   <footer>Sarah Naiane · 2026</footer>
+  </div>
 </div>
 </main>
 <script>
